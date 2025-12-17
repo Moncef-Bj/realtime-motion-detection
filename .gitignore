@@ -1,0 +1,6 @@
+*.exe
+*.dll
+*.o
+screenshots/
+screenshot_*.png
+build/
