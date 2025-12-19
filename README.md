@@ -1,6 +1,6 @@
-# 🎥 Real-Time Motion Detection System
+# Real-Time Motion Detection System
 
-A high-performance motion detection application built with **C++** and **OpenCV**. Uses the MOG2 (Mixture of Gaussians) background subtraction algorithm for professional-grade motion detection.
+A high-performance motion detection application built with C++ and OpenCV. Uses the MOG2 (Mixture of Gaussians) background subtraction algorithm for professional-grade motion detection.
 
 ![C++](https://img.shields.io/badge/C++-17-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.12-green.svg)
@@ -9,20 +9,20 @@ A high-performance motion detection application built with **C++** and **OpenCV*
 
 ---
 
-## ✨ Features
+## Features
 
-- 🔍 **MOG2 Algorithm** - Professional background subtraction for accurate detection
-- ⚡ **Real-time Processing** - Low latency video processing (~30 FPS)
-- 📊 **Multi-View Display** - See original, mask, and detection simultaneously
-- 🎚️ **Adjustable Sensitivity** - Fine-tune detection with keyboard controls
-- 📸 **Screenshot Capture** - Save frames with detected motion
-- 🕐 **Timestamp Overlay** - Security camera style timestamp
-- 📈 **FPS Counter** - Real-time performance monitoring
-- 🎨 **Color-Coded Alerts** - Green/Orange/Red based on motion intensity
+- **MOG2 Algorithm** - Professional background subtraction for accurate detection
+- **Real-time Processing** - Low latency video processing (~30 FPS)
+- **Multi-View Display** - See original, mask, and detection simultaneously
+- **Adjustable Sensitivity** - Fine-tune detection with keyboard controls
+- **Screenshot Capture** - Save frames with detected motion
+- **Timestamp Overlay** - Security camera style timestamp
+- **FPS Counter** - Real-time performance monitoring
+- **Color-Coded Alerts** - Green/Orange/Red based on motion intensity
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -50,7 +50,7 @@ g++ src/main.cpp -o motion_detection.exe -Iinclude -IC:/msys64/mingw64/include/o
 
 ---
 
-## ⌨️ Controls
+## Controls
 
 | Key | Action |
 |-----|--------|
@@ -63,7 +63,7 @@ g++ src/main.cpp -o motion_detection.exe -Iinclude -IC:/msys64/mingw64/include/o
 
 ---
 
-## 🛠️ How It Works
+## How It Works
 
 1. **Background Subtraction (MOG2)** - Learns the static background and identifies moving foreground
 2. **Thresholding** - Removes shadows and noise from the motion mask
@@ -73,26 +73,32 @@ g++ src/main.cpp -o motion_detection.exe -Iinclude -IC:/msys64/mingw64/include/o
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 ```
 realtime-motion-detection/
 ├── README.md
 ├── LICENSE
-├── CMakeLists.txt
 ├── include/
 │   └── motion_detector.hpp
-├── src/
-│   └── main.cpp
-└── platforms/
-    └── qwindows.dll
+└── src/
+    └── main.cpp
 ```
 
 ---
 
-## 📝 License
+## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+MIT License - see [LICENSE](LICENSE) for details.
+```
 
 ---
 
-⭐ Give a star if this project helped you!
+## Pour mettre à jour
+
+1. Remplace le contenu de `README.md` avec ce texte
+2. Sauvegarde (`Ctrl + S`)
+3. Push sur GitHub :
+```
+git add README.md
+git commit -m "Clean up README"
+git push
