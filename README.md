@@ -89,16 +89,3 @@ realtime-motion-detection/
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.
-```
-
----
-
-## Pour mettre à jour
-
-1. Remplace le contenu de `README.md` avec ce texte
-2. Sauvegarde (`Ctrl + S`)
-3. Push sur GitHub :
-```
-git add README.md
-git commit -m "Clean up README"
-git push
